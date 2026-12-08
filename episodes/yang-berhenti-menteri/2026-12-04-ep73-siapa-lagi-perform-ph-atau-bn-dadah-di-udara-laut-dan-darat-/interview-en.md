@@ -34,6 +34,14 @@ model: claude-haiku-5-5, claude-sonnet-5-5, gemini-4-hydrogen-medium, gemini-4-n
 note: Full English translation of interview.md (the mixed-language newspaper-style rewrite), translated segment by segment.
 ---
 
+<!-- nav -->
+**Yang Berhenti Menteri episode 73 — Siapa Lagi Perform? PH atau BN? Dadah di Udara, Laut dan Darat**  
+4 December 2026 · 3h 6m · [watch on YouTube](https://www.youtube.com/watch?v=dwegx9dEZvQ)
+
+This episode: [verbatim raw transcript](raw.md) · [interview, original mixed language](interview.md) · **interview in English** · [interview in Bahasa Melayu](interview-ms.md)  
+The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../README.ms.md) · [how these were made](../../../METHODOLOGY.md)
+<!-- /nav -->
+
 # Interview (English)
 
 **Haziq:** Assalamualaikum and greetings. This is the Yang Berhenti Menteri podcast, episode 73, as usual with Rafizi Ramli. We've hit 73, YB.
@@ -460,7 +468,7 @@ Don't even talk about 5G. In our daily use, I doubt it. Most of us are basically
 
 **Haziq:** "We have views from stakeholders, and we measure the ability of rural users to access and media freedom. so the achievement is that we can see wholesale prices falling, the Center for Independent Journalism also raised concerns about wider regulatory powers, media censorship, so."
 
-**Rafizi:** Yes, that one is the view of interested parties. If you ask the people, it failed completely. As Communications Minister, he is remembered for riding a bicycle in the office and also for 6-7. That is what is remembered. What we haven't included are other issues. If it's structural reform, if we want to be fair, actually nothing at all was done about the industry. We don't see any development in the industry. But because we want to use the grading from earlier, unless there is a clear deterioration, it gets it. Coming back to the views of interested parties, if we go by that, it is much lower than that, and it is tied to measurable outcomes. I am trying to be biased toward generous, otherwise people will say he is bitter. So it gets seven. But actually, if you look at the PH government, the ministers from PH who were supposed to be under the PH Communications Minister, the easiest thing to achieve was media freedom. But media freedom plunged from 73 to 95. Ramanan was reprimanded, and there was Malaysiakini, which for me is quite clear. The same goes for the issue of rural household internet access, the improvement is very small, 89.1 to 90.7 percent, about 1.6 percent in a period of 3-4 years. So, let me see the figure here. The urban-rural gap, based on DOSM's measure, right. Actually, the urban-rural gap only improved by 0.7%. Urban internet coverage is 99%, rural 91%, so there is an 8.3% gap for 2025. This is official government data. Compared with 2024, the gap was 8.5%. So the increase is not even 1%. But okay, based on all of this, it gets 62. What does 62 actually mean,? What about SPM?
+**Rafizi:** Yes, that one is the view of interested parties. If you ask the people, it failed completely. As Communications Minister, he is remembered for riding a bicycle in the office and also for 6-7. That is what is remembered. What we haven't included are other issues. If it's structural reform, if we want to be fair, actually nothing at all was done about the industry. We don't see any development in the industry. But because we want to use the grading from earlier, unless there is a clear deterioration, it gets it. Coming back to the views of interested parties, if we go by that, it is much lower than that, and it is tied to measurable outcomes. I am trying to be biased toward generous, otherwise people will say he is bitter. So it gets seven. But actually, if you look at the PH government, the ministers from PH who were supposed to be under the PH Communications Minister, the easiest thing to achieve was media freedom. But media freedom plunged from 73 to 95. Ramanan was reprimanded, and there was Malaysiakini, which for me is quite clear. The same goes for the issue of rural household internet access, the improvement is very small, 89.1 to 90.7 percent, about 1.6 percent in a period of 3-4 years. So, let me see the figure here. The urban-rural gap, based on DOSM's measure, right. Actually, the urban-rural gap only improved by 0.7%. Urban internet coverage is 99%, rural 91%, so there is an 8.3% gap for 2025. This is official government data. Compared with 2024, the gap was 8.5%. So the increase is not even 1%. But okay, based on all of this, it gets 62. What does 62 actually mean? What about SPM?
 
 **Haziq:** 75 is an A minus, 70 is a B plus, 65 is a B. So a C plus or a C, depending on the institution, I guess.
 

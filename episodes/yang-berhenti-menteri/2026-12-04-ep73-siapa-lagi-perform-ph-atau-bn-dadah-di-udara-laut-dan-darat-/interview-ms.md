@@ -34,6 +34,14 @@ model: claude-haiku-5-5, claude-sonnet-5-5, gemini-4-hydrogen-medium, gemini-4-n
 note: Terjemahan penuh Bahasa Melayu bagi interview.md (versi gaya akhbar dwibahasa), diterjemah segmen demi segmen.
 ---
 
+<!-- nav -->
+**Yang Berhenti Menteri episode 73 — Siapa Lagi Perform? PH atau BN? Dadah di Udara, Laut dan Darat**  
+4 December 2026 · 3h 6m · [watch on YouTube](https://www.youtube.com/watch?v=dwegx9dEZvQ)
+
+This episode: [verbatim raw transcript](raw.md) · [interview, original mixed language](interview.md) · [interview in English](interview-en.md) · **interview in Bahasa Melayu**  
+The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../README.ms.md) · [how these were made](../../../METHODOLOGY.md)
+<!-- /nav -->
+
 # Interview (Bahasa Melayu)
 
 **Haziq:** Assalamualaikum dan salam sejahtera. Podcast Yang Berhenti Menteri, episod ke-73, seperti biasa bersama saudara Rafizi Ramli. Kita sudah sampai episod ke-73, YB.
@@ -448,7 +456,7 @@ Jangan cakap pasal 5G pun. Dalam penggunaan harian kita, saya ragu. Kebanyakan k
 
 **Haziq:** "Kita ada pandangan daripada pihak berkepentingan dan kita mengukur kemampuan pengguna akses luar bandar dan kebebasan media. jadi pencapaiannya ialah kita dapat lihat harga borong menurun, Center for Independent Journalism juga membangkitkan kebimbangan tentang kuasa kawal selia yang lebih luas, penapisan media lah jadi."
 
-**Rafizi:** Yalah, yang ini pandangan pihak berkepentingan. Kalau tanya rakyat, dia gagal segagalnya. Sebagai Menteri Komunikasi, dia diingati dengan naik basikal dalam pejabat dan juga 6-7. Yang itu yang diingati. Yang kita tak masukkan lagi isu-isu lain. Kalau reformasi struktur, kalau nak berlaku adil, sebenarnya tak ada apa langsung yang dibuat pasal industri. Kita tak nampak perkembangan industri. Tetapi sebab kita nak pakai penggredan tadi, kecuali ada kemerosotan yang jelas, dia dapatlah. Kembali kepada pandangan pihak berkepentingan, kalau ikutnya memang jauh lebih rendah daripada itu, dan berkait kepada hasil yang boleh diukur. Saya cuba condong kepada bermurah hati, nanti orang kata dia pahit hati. Jadi dapatlah tujuh. Tetapi sebenarnya, kalau tengok kerajaan PH, menteri daripada PH yang sepatutnya di bawah menteri komunikasi dari PH, perkara yang paling mudah untuk dicapai ialah kebebasan media. Tetapi kebebasan media jatuh merudum daripada 73 ke 95. Ramanan tegur, ada Malaysiakini, yang itu bagi saya agak jelas. Sama juga isu akses internet isi rumah luar bandar, peningkatannya kecil sangat, 89.1 kepada 90.7 peratus, lebih kurang 1.6 peratus dalam tempoh 3-4 tahun. Jadi, biar saya lihat angka di sini. Jurang bandar-luar bandar, kalau ikut ukuran DOSM kan. Sebenarnya, jurang bandar-luar bandar hanya bertambah baik sebanyak 0.7% sahaja. Liputan internet bandar 99%, luar bandar 91%, jadi ada jurang 8.3% untuk 2025. Ini data rasmi kerajaan, berbanding 2024, jurang itu 8.5%. Jadi peningkatannya tak sampai 1% pun. Tetapi okaylah, berdasarkan semua ini dapatlah 62. 62 ni maksudnya dapat apa,? Kalau SPM?
+**Rafizi:** Yalah, yang ini pandangan pihak berkepentingan. Kalau tanya rakyat, dia gagal segagalnya. Sebagai Menteri Komunikasi, dia diingati dengan naik basikal dalam pejabat dan juga 6-7. Yang itu yang diingati. Yang kita tak masukkan lagi isu-isu lain. Kalau reformasi struktur, kalau nak berlaku adil, sebenarnya tak ada apa langsung yang dibuat pasal industri. Kita tak nampak perkembangan industri. Tetapi sebab kita nak pakai penggredan tadi, kecuali ada kemerosotan yang jelas, dia dapatlah. Kembali kepada pandangan pihak berkepentingan, kalau ikutnya memang jauh lebih rendah daripada itu, dan berkait kepada hasil yang boleh diukur. Saya cuba condong kepada bermurah hati, nanti orang kata dia pahit hati. Jadi dapatlah tujuh. Tetapi sebenarnya, kalau tengok kerajaan PH, menteri daripada PH yang sepatutnya di bawah menteri komunikasi dari PH, perkara yang paling mudah untuk dicapai ialah kebebasan media. Tetapi kebebasan media jatuh merudum daripada 73 ke 95. Ramanan tegur, ada Malaysiakini, yang itu bagi saya agak jelas. Sama juga isu akses internet isi rumah luar bandar, peningkatannya kecil sangat, 89.1 kepada 90.7 peratus, lebih kurang 1.6 peratus dalam tempoh 3-4 tahun. Jadi, biar saya lihat angka di sini. Jurang bandar-luar bandar, kalau ikut ukuran DOSM kan. Sebenarnya, jurang bandar-luar bandar hanya bertambah baik sebanyak 0.7% sahaja. Liputan internet bandar 99%, luar bandar 91%, jadi ada jurang 8.3% untuk 2025. Ini data rasmi kerajaan, berbanding 2024, jurang itu 8.5%. Jadi peningkatannya tak sampai 1% pun. Tetapi okaylah, berdasarkan semua ini dapatlah 62. 62 ni maksudnya dapat apa? Kalau SPM?
 
 **Haziq:** 75 A-, 70 B+, 65 B. C+ atau C, bergantung pada institusi juga.
 
