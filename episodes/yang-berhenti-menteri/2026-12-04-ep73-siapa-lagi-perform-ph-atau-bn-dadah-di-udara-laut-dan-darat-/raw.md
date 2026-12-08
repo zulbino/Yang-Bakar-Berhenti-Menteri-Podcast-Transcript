@@ -21,9 +21,7 @@ The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../R
 
 # Raw Transcript
 
-[00:44] Haziq: Assalamualaikum dan salam sejahtera. Podcast yang Berhenti Menteri, episod ke-73. Macam biasa dengan saudara Rafizi Ramli. Dan saya ada sekali. Ya, itulah. Kita 73.
-
-[00:57] Haziq: 73, YB.
+[00:44] Haziq: Assalamualaikum dan salam sejahtera. Podcast yang Berhenti Menteri, episod ke-73. Macam biasa dengan saudara Rafizi Ramli. Dan saya ada sekali. Ya, itulah. Kita 73. 73, YB.
 
 [00:58] Rafizi: Rasa penat la kan. Lagipun ni hujung tahun, orang nak cuti.
 
@@ -113,7 +111,7 @@ The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../R
 
 [15:43] Haziq: Dia maksudnya setiap kali YB balas apa semua. Dia akan ada balasan lah. Tapi balasan tu, jadi makin kelakar. Jadi rasa bagus juga kalau ada respon-respon ini setiap minggulah.
 
-[15:56] Rafizi: Yang ini yang... konteks sebenar yang Haziq engkau selalu petik unintended consequences kan. Inilah namanya unintended consequences sebab err,... bila budak ni ni... dia kan, apa nama ni, Biro hal ehwal Rafizi [gasp] kan. Sebab dia cemerlang sangat buat kerja ni kan. Dia sebenarnya mengundang lebih banyak cemuhan dan makian terhadap PKR dan Ramanan dan juga AMK. Jadi unintended consequence-nya baguslah dia terus buat kan... lagi banyak dia buat lagi banyak emoji lah dapat kan jadi [laughter] Aku pergi tengok lah... dia appear on timeline kan so aku petik lah, emoji gelak kan kat dia sampai 5,000 [laughter] gelak kat dia kan
+[15:56] Rafizi: Yang ini yang... konteks sebenar yang Haziq engkau selalu petik unintended consequences kan. Inilah namanya unintended consequences sebab err,... bila budak ni ni... dia kan, apa nama ni, Biro hal ehwal Rafizi kan. Sebab dia cemerlang sangat buat kerja ni kan. Dia sebenarnya mengundang lebih banyak cemuhan dan makian terhadap PKR dan Ramanan dan juga AMK. Jadi unintended consequence-nya baguslah dia terus buat kan... lagi banyak dia buat lagi banyak emoji lah dapat kan jadi [laughter] Aku pergi tengok lah... dia appear on timeline kan so aku petik lah, emoji gelak kan kat dia sampai 5,000 [laughter] gelak kat dia kan
 
 [16:51] Haziq: Murahnya hati. Okay
 

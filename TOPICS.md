@@ -1613,3 +1613,23 @@ the video before quoting anyone.
 - Pemansuhan UPSR/PT3 dan sistem permohonan kemasukan SBP/MRSM (PKSK) yang semakin kompleks
 - Rangka kerja menilai prestasi menteri: structural shift, performance delivery, value for money, stakeholders, outcome
 - Kritikan terhadap budaya performative politics dan KPI kerajaan Madani berbanding dakwaan menteri BN lebih perform
+
+## YBhM ep73 &mdash; 2026-12-04
+
+[Siapa Lagi Perform? PH atau BN? Dadah di Udara, Laut dan Darat | YBM #73](https://www.youtube.com/watch?v=dwegx9dEZvQ) &middot; [raw](episodes/yang-berhenti-menteri/2026-12-04-ep73-siapa-lagi-perform-ph-atau-bn-dadah-di-udara-laut-dan-darat-/raw.md) &middot; [mixed](episodes/yang-berhenti-menteri/2026-12-04-ep73-siapa-lagi-perform-ph-atau-bn-dadah-di-udara-laut-dan-darat-/interview.md) &middot; [EN](episodes/yang-berhenti-menteri/2026-12-04-ep73-siapa-lagi-perform-ph-atau-bn-dadah-di-udara-laut-dan-darat-/interview-en.md) &middot; [MS](episodes/yang-berhenti-menteri/2026-12-04-ep73-siapa-lagi-perform-ph-atau-bn-dadah-di-udara-laut-dan-darat-/interview-ms.md)
+
+- Isu vigilante dan budaya 'main hakim sendiri' di Kuala Lumpur terhadap warga asing
+- Kontroversi aplikasi TuJu, pekeliling Lembaga Lebuhraya dan siasatan SPRM
+- Balasan AMK/Ramanan terhadap podcast YBM dan isu ejaan Awani
+- Banjir Selangor dan tuding-menuding antara kerajaan persekutuan, NADMA dan kerajaan negeri
+- Kenyataan Fadillah Yusof mengenai Sarawak dan contoh China dalam konteks PRN Sarawak
+- Pertelingkahan exco Kedah Dr Haim dengan Fadhlina Sidek tentang pelajar miskin dibuang sekolah
+- Kebocoran kertas soalan SPM dan kelemahan sistem kawalan peperiksaan
+- Isu integriti, rasuah dan sistem nilai masyarakat termasuk peranan agamawan dan merit
+- Kertas Putih Agenda Negara Menua dan National Aging Blueprint
+- Pengenalan lima kriteria penilaian prestasi menteri (structural reform, performance delivery, value for money, stakeholder views, measurable outcome)
+- Aura farming dan manufactured political image dalam kalangan pemimpin politik
+- Penilaian prestasi Fahmi Fadzil: 5G, DNB, jalur lebar dan kebebasan media
+- Penilaian prestasi Kementerian Perladangan dan Komoditi: tanam semula sawit, pekerja asing dan industri getah
+- Penilaian prestasi Nga Kor Ming/KPKT: perumahan mampu milik, PBT, MyKiosk dan rumah terbengkalai
+- Penilaian prestasi Kementerian Pertahanan: projek LCS, LTAT dan pergantungan UMNO/BN
