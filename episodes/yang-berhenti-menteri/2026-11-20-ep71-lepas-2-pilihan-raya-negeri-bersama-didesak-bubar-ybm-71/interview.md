@@ -34,6 +34,14 @@ model: claude-haiku-5-5, claude-sonnet-5-5, gemini-4-neon-high
 note: Polished newspaper-style Q&A rewrite, kept in the original mixed English/Bahasa Melayu (closest to how it was actually spoken). Rewritten segment by segment, each segment gated on length, Malay density, figures and speaker labels. See raw.md for the unedited transcript, or interview-en.md / interview-ms.md for single-language versions.
 ---
 
+<!-- nav -->
+**Yang Berhenti Menteri episode 71 — Lepas 2 Pilihan Raya Negeri, BERSAMA Didesak Bubar**  
+20 November 2026 · 2h 42m · [watch on YouTube](https://www.youtube.com/watch?v=BNrERf-ApvU)
+
+This episode: [verbatim raw transcript](raw.md) · **interview, original mixed language** · [interview in English](interview-en.md) · [interview in Bahasa Melayu](interview-ms.md)  
+The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../README.ms.md) · [how these were made](../../../METHODOLOGY.md)
+<!-- /nav -->
+
 # Interview
 
 **Haziq:** Assalamualaikum dan salam sejahtera, kembali semula lepas 2 minggu.
@@ -120,7 +128,7 @@ Lepas ini akan ada pemilihan UMNO. Yang terakhir 2023. Sepatutnya setiap tiga ta
 
 **Rafizi:** Awal berkempen. Dia lebih banyak lanyak PH, dan Dato' Seri Anwar lebih nampak hero. Lepas tu Dato' Seri Anwar pergi maafkan, tak ada tindakan, paling kurang surat tunjuk sebab pun tak ada. Sepatutnya Dato' Seri Anwar bagilah ucapan, Ahmad Maslan, kamu jangan nyet-nyet-nyet. Tapi tak ada, saya maafkan.
 
-Yang baiknya, saya nampak cool dengan semua ini kerana history repeats itself, dan those who don't learn from history are condemned to repeat the same mistakes. Strategi UMNO ni sangat berkesan sejak 2022 bila bentuk kerajaan. Ni genap 4 tahun, esok kot 22 November. Kalau perasan, UMNO duduk kat belakang kipas Datuk Seri Anwar je. Bagus Datuk Seri Anwar, Sir, you're the best Sir. Aku selalu ulang, aku pun tak panggil Anwar Ibrahim ni Sir. Aku pernah tegur salah seorang, tanya kenapa panggil Sir.
+Yang baiknya, saya nampak cool dengan semua ini kerana history repeats itself, dan those who don't learn from history are condemned to repeat the same mistakes. Strategi UMNO ni sangat berkesan sejak 2022 bila bentuk kerajaan. Ni genap 4 tahun, esok kot 22 November. Kalau perasan, UMNO duduk kat belakang kipas Dato' Seri Anwar je. Bagus Dato' Seri Anwar, Sir, you're the best Sir. Aku selalu ulang, aku pun tak panggil Anwar Ibrahim ni Sir. Aku pernah tegur salah seorang, tanya kenapa panggil Sir.
 
 **Rafizi:** Tanya salah seorang menteri UMNO. Agak feudal, panggil Sir ni. Dia jawab, that's our culture, kita sangat menghormati seorang Perdana Menteri. Jadi strategi dia ialah kipas PM dari belakang. Dia buat baik dengan DAP, dalam kabinet baik dengan Nga Kor Ming, Loke, Hannah Yeoh, baik dengan UMNO. Dia tak macam aku. Aku masuk, duduk, I hardly senyum, fokus. Aku tak pergi shake hands sembang. Dia orang bab PR ni bagus.
 
@@ -130,7 +138,7 @@ Jadi dia berada dalam kerajaan. Perasan tak, orang selalu kata prestasi Menteri 
 
 **Haziq:** They look handsome to stay there.
 
-**Rafizi:** Strategi dia, duduk kat belakang, diam, kurangkan kontroversi. Tapi bila kita nak reform, kita kena ambil tindakan yang berani. Memang the buck stops at Datuk Seri Anwar. Dia yang tak disiplin, dia yang tak push, dia yang tak set the agenda. Dalam kabinet, dia more than happy lambung Menteri UMNO, sembang macam kawan lama. Sebab tu Nik dan I, Lin Kang semua sampai rasa, salah kerajaan ke apa ni, macam kita pula salah parti ni. Nampak macam band of brothers Anwar ni daripada UMNO, bukan daripada PH atau PKR.
+**Rafizi:** Strategi dia, duduk kat belakang, diam, kurangkan kontroversi. Tapi bila kita nak reform, kita kena ambil tindakan yang berani. Memang the buck stops at Dato' Seri Anwar. Dia yang tak disiplin, dia yang tak push, dia yang tak set the agenda. Dalam kabinet, dia more than happy lambung Menteri UMNO, sembang macam kawan lama. Sebab tu Nik dan I, Lin Kang semua sampai rasa, salah kerajaan ke apa ni, macam kita pula salah parti ni. Nampak macam band of brothers Anwar ni daripada UMNO, bukan daripada PH atau PKR.
 
 The good thing is this, strategi UMNO yang sangat berkesan, dan Anwar fell for it untuk 4 tahun ni. Bila dia jadi kerajaan, strategi itu tak boleh pakai. Bila dia tunjuk belang, pantun-pantun Datuk Maslan ni, macam-macam. Bila budak-budak bawah UMNO tunjuk kereta besar, naik private jet, semua ni, fokus social media yang sebelum ini kepada PKR dan PH akan beralih pada UMNO. It's the game they play, tapi dia tak mudah untuk kekal sebagai strategi yang berkekalan. UMNO selepas ini, kalau masuk kerajaan, selepas 8 tahun tak betul-betul mengawal kerajaan. Lapar lama, nafsu besar. Sebab itu kita perlu bina kekuatan dalam BERSAMA, supaya bila perkara itu berlaku, kita ada sebagai check and balance. Buat masa sekarang, kita kena content dengan mereka beria, bergaduh, berpantun, mencaci, lepas tu dimaafkan, lepas tu naik pentas, sheikh balik. Itu satu kemahiran yang diperlukan dalam politik Malaysia. Kemahiran bermuka-muka.
 

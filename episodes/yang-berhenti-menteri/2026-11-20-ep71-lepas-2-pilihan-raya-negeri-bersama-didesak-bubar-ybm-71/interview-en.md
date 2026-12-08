@@ -34,6 +34,14 @@ model: claude-haiku-5-5, claude-sonnet-5-5, gemini-4-neon-high
 note: Full English translation of interview.md (the mixed-language newspaper-style rewrite), translated segment by segment.
 ---
 
+<!-- nav -->
+**Yang Berhenti Menteri episode 71 — Lepas 2 Pilihan Raya Negeri, BERSAMA Didesak Bubar**  
+20 November 2026 · 2h 42m · [watch on YouTube](https://www.youtube.com/watch?v=BNrERf-ApvU)
+
+This episode: [verbatim raw transcript](raw.md) · [interview, original mixed language](interview.md) · **interview in English** · [interview in Bahasa Melayu](interview-ms.md)  
+The archive: [all episodes](../../../README.md) · [in Bahasa Melayu](../../../README.ms.md) · [how these were made](../../../METHODOLOGY.md)
+<!-- /nav -->
+
 # Interview (English)
 
 **Haziq:** Assalamualaikum and peace be upon you all. We're back after two weeks.
@@ -124,7 +132,7 @@ There will be a UMNO election coming up. The last one was 2023. It should be eve
 
 **Rafizi:** Campaigning early. He mostly thrashes PH, and Dato' Seri Anwar looks more like a hero. Then Dato' Seri Anwar goes and forgives, no action taken, at the very least not even a show-cause letter. Dato' Seri Anwar should have given a speech, "Ahmad Maslan, you shouldn't keep going on like that." But there wasn't one, I forgave him.
 
-The good thing is, I look calm about all this because history repeats itself, and those who don't learn from history are condemned to repeat the same mistakes. UMNO's strategy has been very effective since 2022 when the government was formed. It's now four years, tomorrow is probably 22 November. If you noticed, UMNO sits behind Datuk Seri Anwar's fan. Good for Datuk Seri Anwar, Sir, you're the best, Sir. I keep repeating, I don't call this Anwar Ibrahim "Sir." I once asked one of them why they call him Sir.
+The good thing is, I look calm about all this because history repeats itself, and those who don't learn from history are condemned to repeat the same mistakes. UMNO's strategy has been very effective since 2022 when the government was formed. It's now four years, tomorrow is probably 22 November. If you noticed, UMNO sits behind Datuk Seri Anwar's fan. Good for Dato' Seri Anwar, Sir, you're the best, Sir. I keep repeating, I don't call this Anwar Ibrahim "Sir." I once asked one of them why they call him Sir.
 
 **Haziq:** Oh, really?
 
@@ -136,7 +144,7 @@ So he is in the government. Have you noticed, people always say the performance 
 
 **Haziq:** They look handsome to stay there.
 
-**Rafizi:** His strategy is to stay behind, stay quiet, reduce controversy. But when we want to reform, we have to take bold action. The buck truly stops with Datuk Seri Anwar. He is the one who doesn't discipline, he is the one who doesn't push, he is the one who doesn't set the agenda. In the cabinet, he is more than happy to praise UMNO ministers, chatting like old friends. That's why Nik and I, Lin Kang and all of us, end up feeling, is this the government's fault or what, as if we're the ones who are wrong for this party. It looks like Anwar's band of brothers is from UMNO, not from PH or PKR.
+**Rafizi:** His strategy is to stay behind, stay quiet, reduce controversy. But when we want to reform, we have to take bold action. The buck truly stops with Dato' Seri Anwar. He is the one who doesn't discipline, he is the one who doesn't push, he is the one who doesn't set the agenda. In the cabinet, he is more than happy to praise UMNO ministers, chatting like old friends. That's why Nik and I, Lin Kang and all of us, end up feeling, is this the government's fault or what, as if we're the ones who are wrong for this party. It looks like Anwar's band of brothers is from UMNO, not from PH or PKR.
 
 The good thing is this: UMNO's very effective strategy, and Anwar fell for it for these four years. Now that he is in government, that strategy can't be used anymore. When he shows his stripes, Datuk Maslan's pantun and so on, all sorts of things. When the young ones under UMNO show off big cars, travel by private jet, all of this, the social media focus that was previously on PKR and PH will shift to UMNO. It's the game they play, but it is not easy for them to remain a sustainable strategy. UMNO after this, if they join the government, after 8 years of not truly controlling the government. Long hungry, great appetite. That's why we need to build strength within BERSAMA, so that when that happens, we are there as a check and balance. For now, we have to be content with them being eager, fighting, reciting pantun, insulting, then forgiven, then back on stage, shaking hands again. That is a skill needed in Malaysian politics. The skill of showing different faces.
 
