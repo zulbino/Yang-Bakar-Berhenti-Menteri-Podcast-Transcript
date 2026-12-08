@@ -1,12 +1,12 @@
 # Yang Berhenti Menteri: transkrip podcast
 
-Teks penuh podcast Rafizi Ramli *Yang Berhenti Menteri* (YBM), yang dinamakan *Yang Bakar Menteri* sebelum 2025. 74 episod, serta 2 forum awam (Siri Forum BERSAMA); 194.2 jam kesemuanya. Read in [English](README.md).
+Teks penuh podcast Rafizi Ramli *Yang Berhenti Menteri* (YBM), yang dinamakan *Yang Bakar Menteri* sebelum 2025. 80 episod, serta 2 forum awam (Siri Forum BERSAMA); 211.8 jam kesemuanya. Read in [English](README.md).
 
 Rancangan ini menerangkan bagaimana reformasi kerajaan dicadangkan, siapa yang menghalangnya dan kenapa. Butiran itu biasanya terkandung dalam video sepanjang tiga jam. Di sini ia dalam bentuk teks, supaya anda boleh mencari, memetik dan merujuknya.
 
 ## Nota ketepatan
 
-Alat AI mentranskripsi audio dan menulisnya semula sebagai wawancara. Saya mendengar semula bahagian yang dipertikaikan, tetapi **saya tidak menyemak mana-mana episod baris demi baris.** Label penutur mungkin salah, terutamanya apabila orang bercakap serentak. Rujuk `raw.md`, bukan suntingan wawancara. [METHODOLOGY.md](METHODOLOGY.md) (dalam Bahasa Inggeris) menerangkan apa yang menghasilkan setiap fail, kesilapan yang telah saya ukur, dan cara melaporkannya.
+Alat AI mentranskripsi audio dan menulisnya semula sebagai wawancara. Saya membetulkan `raw.md` episod 65 hingga 73 secara manual dengan merujuk video. Bagi episod lain, saya mendengar semula bahagian yang dipertikaikan, tetapi **saya tidak menyemaknya baris demi baris.** Label penutur mungkin salah, terutamanya apabila orang bercakap serentak. Rujuk `raw.md`, bukan suntingan wawancara. [METHODOLOGY.md](METHODOLOGY.md) (dalam Bahasa Inggeris) menerangkan apa yang menghasilkan setiap fail, kesilapan yang telah saya ukur, dan cara melaporkannya.
 
 Kenapa saya menggunakan AI untuk ini: [METHODOLOGY.md](METHODOLOGY.md#why-a-machine-made-these) (dalam Bahasa Inggeris).
 

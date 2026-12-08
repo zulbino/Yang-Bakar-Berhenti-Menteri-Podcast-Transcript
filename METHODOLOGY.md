@@ -3,8 +3,8 @@
 What produced the files in this archive, how they can be wrong, and how to report an error.
 Read it before you cite anything here.
 
-Machines transcribed 194.2 hours of speech and rewrote it as interviews. I reviewed the
-output, but not line by line. Before I caught them, the files had put words in the mouths
+Machines transcribed 211.8 hours of speech and rewrote it as interviews. I reviewed the
+output, but not all of it line by line. Before I caught them, the files had put words in the mouths
 of the wrong real people, and insults in the mouths of people who never said them.
 
 ## Why a machine made these
@@ -22,7 +22,7 @@ AI is here to stay. I use it to automate work that would take me years by hand. 
 agentic AI it takes a fraction of the time, and the quality is good enough to check and
 correct. That is the premise this project starts from.
 
-The corpus is 74 podcast episodes and 2 public forums, 194.2 hours in all. The speakers switch between Malay and English
+The corpus is 80 podcast episodes and 2 public forums, 211.8 hours in all. The speakers switch between Malay and English
 inside one sentence, and often three people talk at once. Transcribing that by hand is
 about a year of full-time work, and I am one person doing this outside a job. A machine
 transcript that can be checked against the video is better than a human one that never
@@ -71,8 +71,9 @@ The `topics:`, `hosts:` and `guests:` fields are also written by a model.
   spelling here is wrong for Fuziah Salleh and right for Akmal Saleh.
 - **Disputed passages**, by listening to the recording.
 
-**I have not verified any episode line by line, except ep65**, which I corrected by hand
-against the video in September 2026. Automated checks cover the whole archive. Human review
+**I corrected the `raw.md` of ep65 to ep73 by hand against the video, from start to end.** That
+covers `raw.md` only, not the interview files built from it. I have not done the same for any
+other episode. Automated checks cover the whole archive. In the other episodes, human review
 covers the places a check pointed at.
 
 ## How these files have been wrong

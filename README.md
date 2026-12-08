@@ -1,12 +1,12 @@
 # Yang Berhenti Menteri: podcast transcripts
 
-The full text of Rafizi Ramli's podcast *Yang Berhenti Menteri* (YBM), named *Yang Bakar Menteri* before 2025. 74 episodes, plus 2 public forums (Siri Forum BERSAMA); 194.2 hours in all. Baca dalam [Bahasa Melayu](README.ms.md).
+The full text of Rafizi Ramli's podcast *Yang Berhenti Menteri* (YBM), named *Yang Bakar Menteri* before 2025. 80 episodes, plus 2 public forums (Siri Forum BERSAMA); 211.8 hours in all. Baca dalam [Bahasa Melayu](README.ms.md).
 
 The show explains how government reforms were proposed, who blocked them and why. That detail usually sits inside a three-hour video. Here it is text, so you can search, quote and cite it.
 
 ## Accuracy note
 
-AI tools transcribed the audio and rewrote it as interviews. I checked disputed passages by ear, but **I have not verified any episode line by line.** Speaker labels can be wrong, most often when people talk over each other. Cite `raw.md`, not the interview edits. [METHODOLOGY.md](METHODOLOGY.md) says what made each file, which errors I have measured, and how to report one.
+AI tools transcribed the audio and rewrote it as interviews. I corrected the `raw.md` of episodes 65 to 73 by hand against the video. In the other episodes, I checked disputed passages by ear, but **I have not verified them line by line.** Speaker labels can be wrong, most often when people talk over each other. Cite `raw.md`, not the interview edits. [METHODOLOGY.md](METHODOLOGY.md) says what made each file, which errors I have measured, and how to report one.
 
 Why I used AI for this at all: [METHODOLOGY.md](METHODOLOGY.md#why-a-machine-made-these).
 
