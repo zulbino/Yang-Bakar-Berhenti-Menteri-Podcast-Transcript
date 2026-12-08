@@ -33,8 +33,10 @@ gets made.
 Each file names the model that produced it in its `model:` frontmatter field.
 
 `raw.md`
-: Speech-to-text by Microsoft's MAI-Transcribe-2, for the 73 episodes and both forums built so far. From 2026-10-04 a new episode uses OpenAI Whisper-large-v3-turbo run locally, and raw.md's `model:` line names the engine used. Filler sounds are
-  removed; nothing is paraphrased. Speaker names come from NVIDIA's Nemotron 3 Diarization,
+: Speech-to-text by Microsoft's MAI-Transcribe-2, for the 73 episodes and both forums built so far. From 2026-10-04 a new episode uses OpenAI Whisper-large-v3-turbo run locally, and raw.md's `model:` line names the engine used. Nothing is paraphrased.
+  Up to ep72, filler sounds are removed. From ep73 they are kept, and sounds such as `[laughter]`
+  are marked from the YouTube caption track. On a Whisper episode, where the caption and a Gemini
+  model agree against Whisper, their words replace Whisper's. Speaker names come from NVIDIA's Nemotron 3 Diarization,
   which decides who speaks at each word, and a voice comparison names each Nemotron speaker.
   A speaker change within two words of a sentence end moves to that end. The owner's own
   rulings, and every `Audience` turn in a forum, are kept as they are. Before 2026-10-20 the
@@ -45,7 +47,8 @@ Each file names the model that produced it in its `model:` frontmatter field.
 `interview.md`
 : An edited newspaper-style Q&A built from `raw.md`, in the original mix of Malay and
   English. It is not a transcript: fillers and false starts are gone. Most were written by
-  Claude Sonnet 5; some by Gemini Flash Lite, Claude Haiku or GLM. From ep65 on, the edit
+  Claude Sonnet 5; others by Claude Haiku, Gemini, GLM and other models, as each file's `model:`
+  line says. From ep65 on, the edit
   is condensed to roughly half the spoken length.
 
 `transcript.md` (Siri Forum BERSAMA only)
@@ -161,13 +164,12 @@ of them. Treat any label during crosstalk as unverified.
 
 ## Automated checks
 
-`python scripts/qa_check.py` checks every episode for the failures above and writes
-`QA_CHECKLIST.md`. A clean row means no known failure was found, not that the episode is
+The scripts named in this file are not published in this repository. `qa_check.py` checks every episode for the failures above. A clean row means no known failure was found, not that the episode is
 verified. Two episodes passed as clean for months while missing 41% and 80% of their
 content.
 
-Measured 2026-09-28: 18 of 74 recordings carry at least one flag, and 6 findings are reviewed
-as harmless, with reasons in `data/qa_reviewed.json`.
+Measured 2026-12-08: 31 of 82 recordings carry at least one flag, and 6 findings are reviewed
+as harmless, with reasons recorded.
 
 ## How to report an error
 

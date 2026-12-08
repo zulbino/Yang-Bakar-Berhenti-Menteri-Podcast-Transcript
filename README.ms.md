@@ -16,12 +16,12 @@ Episod disimpan dalam `episodes/<rancangan>/<tarikh>-<tajuk>/`, empat fail setia
 
 | Fail | Kandungan |
 |---|---|
-| `raw.md` | Hampir kata demi kata, dengan cap masa dan penutur pada setiap giliran. Perkataan pengisi dibuang, tiada apa yang diparafrasa. |
+| `raw.md` | Hampir kata demi kata, dengan cap masa dan penutur pada setiap giliran. Tiada apa yang diparafrasa. Sehingga episod 72, bunyi pengisi dibuang. Mulai episod 73, ia dikekalkan dan bunyi seperti `[laughter]` ditanda. |
 | `interview.md` | Tanya-jawab gaya akhbar yang disunting, dalam campuran Melayu dan Inggeris yang asal. |
 | `interview-en.md` | Wawancara itu, dalam bahasa Inggeris. |
 | `interview-ms.md` | Wawancara itu, dalam bahasa Melayu. |
 
-Setiap fail bermula dengan metadata YAML: tajuk, ID dan URL video, tarikh, tempoh, jumlah tontonan, hos dan tetamu. Fail wawancara turut membawa ringkasan tulisan AI dan tag topik. `data/manifest.json` mengindeks setiap episod.
+Setiap fail bermula dengan metadata YAML: tajuk, ID dan URL video, tarikh, tempoh, jumlah tontonan, hos dan tetamu. Fail wawancara turut membawa ringkasan tulisan AI dan tag topik.
 
 Mula dengan episod 61: [mentah](episodes/yang-berhenti-menteri/2026-08-28-ep61-negeri-miskin-sebab-dianaktiri-keganasan-rumah-tangga-dalam-/raw.md), [wawancara](episodes/yang-berhenti-menteri/2026-08-28-ep61-negeri-miskin-sebab-dianaktiri-keganasan-rumah-tangga-dalam-/interview.md). Layari [Yang Berhenti Menteri, 74 episod](episodes/yang-berhenti-menteri/), [Yang Bakar Menteri, 6 episod](episodes/yang-bakar-menteri/), atau [ikut topik](TOPICS.md).
 

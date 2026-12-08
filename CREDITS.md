@@ -1,7 +1,7 @@
 # Credits and third-party terms
 
-I built this archive almost entirely out of other people's work. The code in `scripts/`
-is glue: it downloads audio, hands it to models other people trained, and checks the
+I built this archive almost entirely out of other people's work. My own code, which is not
+published here, is glue: it downloads audio, hands it to models other people trained, and checks the
 result. Without the projects below there would be no transcripts here at all, and no
 Malay-language ones in particular.
 
@@ -12,7 +12,12 @@ component is, what its licence says, and what its authors ask for.
 
 | Component | What it does here | Licence |
 |---|---|---|
-| [mesolitica/malaysian-whisper-medium-v2](https://huggingface.co/mesolitica/malaysian-whisper-medium-v2) | The local ASR fallback. Malay-language speech recognition, the hardest part of this project | **None declared** -- [see below](#the-licensing-question-on-mesolitica-and-what-the-evidence-says) |
+| Microsoft MAI-Transcribe-2 (Azure) | The words of 73 episodes and both forums | Provider terms |
+| [OpenAI Whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | The words of episodes 67 onward, run locally | MIT |
+| [NVIDIA Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) | Decides who speaks at each word | OpenMDW-1.1 |
+| [LR-ASD](https://github.com/Junhua-Liao/LR-ASD) | Checks that a visible mouth matches the audio | MIT |
+| [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) and [SFace](https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface) (OpenCV) | Find and recognise faces in the video | MIT, Apache-2.0 |
+| [mesolitica/malaysian-whisper-medium-v2](https://huggingface.co/mesolitica/malaysian-whisper-medium-v2) | An earlier local speech-to-text engine. No current transcript uses its words | **None declared** -- [see below](#the-licensing-question-on-mesolitica-and-what-the-evidence-says) |
 | [OpenAI Whisper](https://github.com/openai/whisper) | The base model the above is fine-tuned from | MIT (code), Apache-2.0 (weights) |
 | [pyannote.audio](https://github.com/pyannote/pyannote-audio) + `speaker-diarization-3.1`, `segmentation-3.0` | Works out who is speaking when, on locally-transcribed episodes | MIT, gated -- see below |
 | [wespeaker-voxceleb-resnet34-LM](https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM) | Speaker embeddings, pulled in by the diarization pipeline | **CC-BY-4.0** -- attribution required |
@@ -55,10 +60,10 @@ need a logged-in Hugging Face account to read.
 
 ## Hosted APIs, and what their terms require
 
-None of the three require attribution. They are recorded here because their terms shaped
+None of these require attribution. They are recorded here because their terms shaped
 how this archive was built, and because requiring no attribution still leaves obligations.
 
-**Google Gemini and Google AI Studio** did most of the transcription and rewriting.
+**Google Gemini and Google AI Studio** did early transcription and much of the checking and rewriting.
 Google [doesn't claim ownership](https://ai.google.dev/gemini-api/terms) of generated
 content, and asks for attribution only where the law requires it. The term that matters
 here is the free tier: on unpaid services *"Google uses the content you submit to the
@@ -69,8 +74,8 @@ It is a real property of the unpaid tier, though, so if you point this pipeline 
 private or sensitive audio, use the paid tier, which doesn't train on prompts or
 responses.
 
-**Anthropic Claude**, through the `claude` CLI, ran the rewrite, translation and metadata
-stage on the fallback path. Under the
+**Anthropic Claude**, through the `claude` CLI, wrote most of the interview files and their
+translations. Under the
 [commercial terms](https://www.anthropic.com/legal/commercial-terms), *"Customer (a)
 retains all rights to its Inputs, and (b) owns its Outputs"*, and *"Anthropic may not
 train models on Customer Content from Services"*. They require no attribution. They do
@@ -108,8 +113,7 @@ a separate process. Vendoring it into the repo would change that.
 
 ## The licensing question on mesolitica, and what the evidence says
 
-`mesolitica/malaysian-whisper-medium-v2` is the most important single component here,
-and the reason Malay transcription works at all. **Its model card declares no licence.**
+`mesolitica/malaysian-whisper-medium-v2` produced the first versions of many transcripts. **Its model card declares no licence.**
 I wanted to state that precisely rather than guess, so I queried the Hugging Face API
 across both organisations:
 

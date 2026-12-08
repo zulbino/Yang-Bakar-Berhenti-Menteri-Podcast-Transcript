@@ -16,12 +16,12 @@ Episodes live in `episodes/<show>/<date>-<title>/`, four files each:
 
 | File | Content |
 |---|---|
-| `raw.md` | Close to word for word, with a timestamp and speaker on every turn. Fillers removed, nothing paraphrased. |
+| `raw.md` | Close to word for word, with a timestamp and speaker on every turn. Nothing paraphrased. Up to episode 72, filler sounds are removed. From episode 73, they are kept and sounds such as `[laughter]` are marked. |
 | `interview.md` | Edited newspaper-style Q&A, in the original mix of Malay and English. |
 | `interview-en.md` | The interview, in English. |
 | `interview-ms.md` | The interview, in Malay. |
 
-Each file starts with YAML metadata: title, video ID and URL, date, duration, views, hosts and guests. The interview files add an AI-written summary and topic tags. `data/manifest.json` indexes every episode.
+Each file starts with YAML metadata: title, video ID and URL, date, duration, views, hosts and guests. The interview files add an AI-written summary and topic tags.
 
 Start with episode 61: [raw](episodes/yang-berhenti-menteri/2026-08-28-ep61-negeri-miskin-sebab-dianaktiri-keganasan-rumah-tangga-dalam-/raw.md), [interview](episodes/yang-berhenti-menteri/2026-08-28-ep61-negeri-miskin-sebab-dianaktiri-keganasan-rumah-tangga-dalam-/interview.md). Browse [Yang Berhenti Menteri, 74 episodes](episodes/yang-berhenti-menteri/), [Yang Bakar Menteri, 6 episodes](episodes/yang-bakar-menteri/), or [by topic](TOPICS.md).
 
