@@ -1633,3 +1633,23 @@ the video before quoting anyone.
 - Penilaian prestasi Kementerian Perladangan dan Komoditi: tanam semula sawit, pekerja asing dan industri getah
 - Penilaian prestasi Nga Kor Ming/KPKT: perumahan mampu milik, PBT, MyKiosk dan rumah terbengkalai
 - Penilaian prestasi Kementerian Pertahanan: projek LCS, LTAT dan pergantungan UMNO/BN
+
+## YBhM ep74 &mdash; 2026-12-11
+
+[Rampasan Dadah Meningkat, PRU16 Makin Dekat? | YBM #74](https://www.youtube.com/watch?v=fdOh-Lqt66Y) &middot; [raw](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/raw.md) &middot; [mixed](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview.md) &middot; [EN](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview-en.md) &middot; [MS](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview-ms.md)
+
+- Segmen Beria: kontroversi content creator vigilante dan krisis pelarian Rohingya di Malaysia
+- Lantikan pegawai khas bertaraf Exco di Negeri Sembilan
+- Budaya feudal: poster ''selamat kembali'' dan ucapan hari lahir oleh agensi kerajaan
+- Kontroversi cadangan RCI oleh Timbalan Setiausaha Agong PKR Sivamalar tentang rampasan dadah TUDM
+- Kenyataan kontroversi Menteri Besar Selangor berbanding Tuhan susulan tuntutan letak jawatan
+- Spekulasi tarikh PRU16 dan pembubaran Parlimen Januari/Mac 2027
+- Keretakan hubungan UMNO-PH dan dinamik sokongan GPS/GRS
+- Peluang Dato' Seri Anwar Ibrahim kekal berkuasa dan 'kad' politik yang tinggal
+- Pertukaran Menteri Kewangan II dan senarai calon pengganti
+- Rampasan dadah syabu di TUDM Subang dan statistik rampasan dadah kebangsaan 2016-2025
+- Jenis-jenis dadah: perbezaan syabu, ketamin, heroin, kokain dan dadah sintetik
+- Rangkaian pengedaran dadah dari upstream ke downstream dan peranan Malaysia sebagai hub serantau
+- Dakwaan kumpulan ALIBABA dan kaitannya dengan isu mafia korporat
+- Keperluan undang-undang seperti RICO Amerika untuk membenteras sindiket dadah terancang
+- Perbalahan politik antara KDN dan MINDEF berkaitan isu dadah tentera
