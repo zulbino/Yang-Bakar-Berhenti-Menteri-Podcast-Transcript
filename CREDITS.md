@@ -13,7 +13,7 @@ component is, what its licence says, and what its authors ask for.
 | Component | What it does here | Licence |
 |---|---|---|
 | Microsoft MAI-Transcribe-2 (Azure) | The words of 73 episodes and both forums | Provider terms |
-| [OpenAI Whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | The words of episodes 67 onward, run locally | MIT |
+| [OpenAI Whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | The words of episodes 67 to 73, run locally; from ep74 only the timing of each word | MIT |
 | [NVIDIA Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) | Decides who speaks at each word | OpenMDW-1.1 |
 | [LR-ASD](https://github.com/Junhua-Liao/LR-ASD) | Checks that a visible mouth matches the audio | MIT |
 | [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) and [SFace](https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface) (OpenCV) | Find and recognise faces in the video | MIT, Apache-2.0 |
@@ -26,7 +26,7 @@ component is, what its licence says, and what its authors ask for.
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Audio download, playlist metadata, and the auto-captions used as ground truth | Unlicense |
 | [bgutil-ytdlp-pot-provider](https://github.com/Brainicism/bgutil-ytdlp-pot-provider) | PO tokens, without which YouTube serves nothing usable | GPL-3.0 |
 | [PyTorch](https://pytorch.org/), [torchaudio](https://github.com/pytorch/audio), [Transformers](https://github.com/huggingface/transformers), [Hugging Face Hub](https://github.com/huggingface/huggingface_hub), [soundfile](https://github.com/bastibe/python-soundfile), [NumPy](https://numpy.org/), [PyYAML](https://pyyaml.org/) | Everything underneath | Apache-2.0 / BSD / MIT |
-| Google Gemini / AI Studio, Anthropic Claude, Speechmatics | Hosted APIs for transcription, rewriting and verification | Provider terms -- see below |
+| Google Gemini / AI Studio, Anthropic Claude, Speechmatics | Hosted APIs for transcription, rewriting and verification; Gemini (Hydrogen, through Antigravity) writes the words of ep74 onward | Provider terms -- see below |
 
 Two things I relied on are not code. **YouTube's own auto-captions** are the reference
 every transcript is checked against. [**@mediarakyat**](https://www.youtube.com/@mediarakyat)

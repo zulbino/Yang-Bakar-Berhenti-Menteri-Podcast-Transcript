@@ -38,6 +38,11 @@ Each file names the model that produced it in its `model:` frontmatter field.
   are marked from the YouTube caption track. On a Whisper episode, where the caption and a Gemini
   model agree against Whisper, their words replace Whisper's. Speaker names come from NVIDIA's Nemotron 3 Diarization,
   which decides who speaks at each word, and a voice comparison names each Nemotron speaker.
+  From ep74 the words come from Google's Gemini (the Hydrogen model, through Antigravity), heard
+  in 4-minute windows, and Hydrogen also names the speakers. Gemini named Farhan's turns as Haziq's
+  (ep74: 377 of his 655 words), so a turn's name changes between Haziq and Farhan only where
+  Nemotron, run on the Whisper timing of each word, and a voice comparison both say so. Against the
+  owner's checked ep74 text, 0.73% of words carry the wrong name.
   A speaker change within two words of a sentence end moves to that end. The owner's own
   rulings, and every `Audience` turn in a forum, are kept as they are. Before 2026-10-20 the
   names came from the show's camera cuts; ep47 and ep61 still do.
