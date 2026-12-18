@@ -1,5 +1,5 @@
 ---
-title: 'Rampasan Dadah Meningkat, PRU16 Makin Dekat? | YBM #74'
+title: 'Dadah-Mafia-Rasuah: Siapa Tokan Dadah Paling Besar? | YBM #74'
 video_id: fdOh-Lqt66Y
 youtube_url: https://www.youtube.com/watch?v=fdOh-Lqt66Y
 channel: Rafizi Ramli
@@ -12,7 +12,7 @@ note: 'Raw transcript from Gemini 4 Hydrogen (through the Antigravity CLI) in 24
 ---
 
 <!-- nav -->
-**Yang Berhenti Menteri episode 74 — Rampasan Dadah Meningkat, PRU16 Makin Dekat?**  
+**Yang Berhenti Menteri episode 74 — Dadah-Mafia-Rasuah: Siapa Tokan Dadah Paling Besar?**  
 11 December 2026 · 3h 11m · [watch on YouTube](https://www.youtube.com/watch?v=fdOh-Lqt66Y)
 
 This episode: **verbatim raw transcript** · [interview, original mixed language](interview.md) · [interview in English](interview-en.md) · [interview in Bahasa Melayu](interview-ms.md)  

@@ -1636,7 +1636,7 @@ the video before quoting anyone.
 
 ## YBhM ep74 &mdash; 2026-12-11
 
-[Rampasan Dadah Meningkat, PRU16 Makin Dekat? | YBM #74](https://www.youtube.com/watch?v=fdOh-Lqt66Y) &middot; [raw](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/raw.md) &middot; [mixed](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview.md) &middot; [EN](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview-en.md) &middot; [MS](episodes/yang-berhenti-menteri/2026-12-11-ep74-rampasan-dadah-meningkat-pru16-makin-dekat-ybm-74/interview-ms.md)
+[Dadah-Mafia-Rasuah: Siapa Tokan Dadah Paling Besar? | YBM #74](https://www.youtube.com/watch?v=fdOh-Lqt66Y) &middot; [raw](episodes/yang-berhenti-menteri/2026-12-11-ep74-dadah-mafia-rasuah-siapa-tokan-dadah-paling-besar-ybm-74/raw.md) &middot; [mixed](episodes/yang-berhenti-menteri/2026-12-11-ep74-dadah-mafia-rasuah-siapa-tokan-dadah-paling-besar-ybm-74/interview.md) &middot; [EN](episodes/yang-berhenti-menteri/2026-12-11-ep74-dadah-mafia-rasuah-siapa-tokan-dadah-paling-besar-ybm-74/interview-en.md) &middot; [MS](episodes/yang-berhenti-menteri/2026-12-11-ep74-dadah-mafia-rasuah-siapa-tokan-dadah-paling-besar-ybm-74/interview-ms.md)
 
 - Segmen Beria: kontroversi content creator vigilante dan krisis pelarian Rohingya di Malaysia
 - Lantikan pegawai khas bertaraf Exco di Negeri Sembilan
@@ -1653,3 +1653,23 @@ the video before quoting anyone.
 - Dakwaan kumpulan ALIBABA dan kaitannya dengan isu mafia korporat
 - Keperluan undang-undang seperti RICO Amerika untuk membenteras sindiket dadah terancang
 - Perbalahan politik antara KDN dan MINDEF berkaitan isu dadah tentera
+
+## YBhM ep75 &mdash; 2026-12-17
+
+[Firing Squad - Tanya Terus, Saya Jawab | YBM #75](https://www.youtube.com/watch?v=jOIh_-6qYrY) &middot; [raw](episodes/yang-berhenti-menteri/2026-12-17-ep75-firing-squad-tanya-terus-saya-jawab-ybm-75/raw.md) &middot; [mixed](episodes/yang-berhenti-menteri/2026-12-17-ep75-firing-squad-tanya-terus-saya-jawab-ybm-75/interview.md) &middot; [EN](episodes/yang-berhenti-menteri/2026-12-17-ep75-firing-squad-tanya-terus-saya-jawab-ybm-75/interview-en.md) &middot; [MS](episodes/yang-berhenti-menteri/2026-12-17-ep75-firing-squad-tanya-terus-saya-jawab-ybm-75/interview-ms.md)
+
+- Struktur demokrasi dalaman dan perlembagaan BERSAMA
+- Strategi pilihan raya BERSAMA: PRN Johor dan Melaka, kriteria bertanding dan PRU16
+- Pelan jaringan keselamatan sosial dan belanjawan bayangan BERSAMA
+- Cadangan GST 5% berbanding SST 8% dan dasar percukaian
+- Kesedaran jenama BERSAMA dan keanggotaan parti
+- Hubungan PH, BN, PN dan kerjasama progresif menghadapi PRU16
+- Sarawak, Sabah dan larangan masuk Rafizi ke Sarawak
+- Tuntutan Petros terhadap Petronas dan hak gas Sarawak
+- Rasuah, dadah, mafia korporat dan jenayah di Malaysia
+- Kes Arm dan kes SPRM berkaitan anak Rafizi
+- Pengunduran Rafizi dari PKR dan pemilihan PKR
+- Merdeka Center, approval rating dan survei politik
+- E-voting Azalina dan cadangan pilihan raya digital
+- Budaya kuasa dalam PDRM, tentera dan penjawat awam
+- Ekstremisme sayap kanan dan naratif harapan
