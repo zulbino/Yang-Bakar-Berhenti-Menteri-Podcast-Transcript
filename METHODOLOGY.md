@@ -76,7 +76,7 @@ The `topics:`, `hosts:` and `guests:` fields are also written by a model.
   spelling here is wrong for Fuziah Salleh and right for Akmal Saleh.
 - **Disputed passages**, by listening to the recording.
 
-**I corrected the `raw.md` of ep65 to ep73 by hand against the video, from start to end.** That
+**I corrected the `raw.md` of ep65 to ep74 by hand against the video, from start to end.** That
 covers `raw.md` only, not the interview files built from it. I have not done the same for any
 other episode. Automated checks cover the whole archive. In the other episodes, human review
 covers the places a check pointed at.
@@ -174,7 +174,7 @@ The scripts named in this file are not published in this repository. `qa_check.p
 verified. Two episodes passed as clean for months while missing 41% and 80% of their
 content.
 
-Measured 2026-12-08: 31 of 82 recordings carry at least one flag, and 6 findings are reviewed
+Measured 2026-12-22: 32 of 84 recordings carry at least one flag, and 6 findings are reviewed
 as harmless, with reasons recorded.
 
 ## How to report an error

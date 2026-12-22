@@ -7,8 +7,8 @@ publish_date: '2026-12-17'
 duration_seconds: 11600
 duration: 3h 13m
 view_count: 10215
-model: openai/whisper-large-v3-turbo
-note: 'Raw transcript from openai/whisper-large-v3-turbo run locally, verbatim style, with word times from forced alignment (scripts/lib_forced_align.py). Speaker labels come from NVIDIA Nemotron 3 Diarization at each word''s own time (scripts/voice_label_raw.py, owner''s decisions 2026-10-16 and 2026-10-18); its speakers are named by WeSpeaker ResNet34 voice profiles learned from the camera seconds of other episodes, or of this episode for a speaker no other episode has, and a word Nemotron leaves silent takes the voice profile''s label. Built by scripts/mai_camera_raw.py; the word sequence is the engine''s, unchanged, apart from the reviewed name corrections in fix_proper_nouns.py and the owner-verified passage kept from the previous transcript (no gold passage recorded for this video; owner rulings over the camera: none recorded for this episode). See interview.md for the polished newspaper-style rewrite.'
+model: gemini-4-hydrogen-medium
+note: 'Raw transcript from Gemini 4 Hydrogen (through the Antigravity CLI) in 240-second windows, words and speaker labels, joined into one file (scripts/window_raw_build.py). Haziq/Farhan turns change only where NVIDIA Nemotron 3 Diarization (aligned to Whisper word times) and WeSpeaker ResNet34 voice profiles both agree. Text steps applied: reviewed name, honorific and title maps (fix_proper_nouns.py, check_honorifics.py), web checks of rare words, hesitation sounds and sound-only turns cleaned (fillers_to_dots.py), same-speaker turns joined, capitals and sound tags from the YouTube caption. Published from the pipeline copy with no owner edit against the video. See interview.md for the polished newspaper-style rewrite.'
 ---
 
 <!-- nav -->
